@@ -1,0 +1,26 @@
+# 1. 가상 환경 폴더 (필수 제외)
+venv/
+.venv/
+env/
+
+# 2. Python 캐시 및 빌드 파일
+# Python이 자동으로 생성하는 컴파일된 파일과 빌드 아티팩트
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# 3. 모델 및 임베딩 데이터 (대용량 파일)
+data/*.pkl
+data/embeddings/
+
+# 4. 환경 설정 및 API 키 
+.env
+.flaskenv
+secrets.yaml
+
+# 5. OS 및 IDE 관련 파일
+.DS_Store # macOS
+.idea/    # PyCharm, IntelliJ
+.vscode/  # VS Code
