@@ -1,0 +1,17 @@
+[
+    {
+        "question": "RAG 시스템에서 Faithfulness 지표가 의미하는 것은 무엇이며, 왜 중요한가요?",
+        "ground_truth": "Faithfulness는 LLM의 답변이 입력으로 제공된 컨텍스트 자료에만 근거하고 있는지, 즉 환각이 없는지를 측정하는 지표입니다. 답변의 신뢰성을 확보하는 데 중요합니다.",
+        "contexts": ["Faithfulness(충실도)는 LLM이 생성한 답변이 RAG 시스템이 제공한 참고 자료(Context)를 얼마나 정확하게 기반으로 작성되었는지를 측정하는 핵심 지표입니다. 이 지표는 답변에 허위 정보나 추측이 없는지 확인합니다."]
+    },
+    {
+        "question": "CrossEncoder를 사용하여 Reranking을 하는 이유를 설명해주세요.",
+        "ground_truth": "CrossEncoder는 1차 검색 모델보다 더 정교하게 질문과 문서 후보의 관련도를 측정하여, LLM에게 전달될 컨텍스트의 품질을 높이기 위함입니다.",
+        "contexts": ["검색된 문서의 품질을 향상시키기 위해 Reranking 기술을 사용합니다. CrossEncoder는 1차 검색된 문서 후보들 중에서 질문과의 관련도를 정교하게 측정하여, 가장 정확한 하나의 문서를 최종적으로 선택(재순위화)하는 데 사용됩니다."]
+    },
+    {
+        "question": "RAG 기술의 주된 목표는 무엇인가요?",
+        "ground_truth": "LLM이 최신 지식에 접근하고 환각(Hallucination)을 줄여 답변의 정확도를 높이는 것입니다.",
+        "contexts": ["RAG(Retrieval-Augmented Generation)는 LLM의 환각(Hallucination) 문제를 줄이고 최신 지식에 접근하도록 돕는 필수적인 기술입니다. RAG는 외부 데이터베이스에서 관련 문서를 검색하여 LLM의 프롬프트에 추가하는 방식으로 작동합니다."]
+    }
+]
